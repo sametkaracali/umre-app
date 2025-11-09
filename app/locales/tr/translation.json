@@ -1,0 +1,22 @@
+{
+  "home": {
+    "title": "Umre Rehberiniz",
+    "subtitle": "Yolculuğunuzda yanınızdayız",
+    "compass": "Kabe Yönü",
+    "counter": "Tavaf & Sa'y",
+    "prayers": "Namaz Vakitleri",
+    "dhikr": "Dualar & Zikirler"
+  },
+  "compass": {
+    "title": "Kabe Yönü",
+    "found": "Kabe yönünü buldunuz! 🕌",
+    "search": "Telefonu etrafınızda çevirin"
+  },
+  "rituals": {
+    "tawaf": "Tavaf",
+    "safa": "Safa-Merve"
+  },
+  "common": {
+    "reset": "Sıfırla"
+  }
+}

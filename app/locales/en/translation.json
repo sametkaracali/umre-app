@@ -1,0 +1,22 @@
+{
+  "home": {
+    "title": "Umre Guide",
+    "subtitle": "We are with you on your journey",
+    "compass": "Qibla Direction",
+    "counter": "Tawaf & Sa'y",
+    "prayers": "Prayer Times",
+    "dhikr": "Supplications & Dhikr"
+  },
+  "compass": {
+    "title": "Qibla Direction",
+    "found": "Qibla direction found! 🕌",
+    "search": "Rotate your phone around you"
+  },
+  "rituals": {
+    "tawaf": "Tawaf",
+    "safa": "Safa-Marwa"
+  },
+  "common": {
+    "reset": "Reset"
+  }
+}

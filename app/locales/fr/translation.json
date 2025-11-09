@@ -1,0 +1,22 @@
+{
+  "home": {
+    "title": "Guide Omra",
+    "subtitle": "Nous sommes avec vous dans votre voyage",
+    "compass": "Direction de la Qibla",
+    "counter": "Tawaf & Sa'y",
+    "prayers": "Heures de prière",
+    "dhikr": "Supplications & Dhikr"
+  },
+  "compass": {
+    "title": "Direction de la Qibla",
+    "found": "Direction de la Qibla trouvée! 🕌",
+    "search": "Tournez votre téléphone autour de vous"
+  },
+  "rituals": {
+    "tawaf": "Tawaf",
+    "safa": "Safa-Marwa"
+  },
+  "common": {
+    "reset": "Réinitialiser"
+  }
+}
